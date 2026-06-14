@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Праздник в каждый дом</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">🎉 Праздник <span>в каждый дом</span></a>
+  <nav>
+    <a href="search.html">Локации</a>
+    <a href="actions.html">Акции</a>
+    <a href="booking.html" class="btn-nav">Забронировать</a>
+  </nav>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-eyebrow">✨ Детские праздники под ключ</span>
+    <h1>Сделаем праздник <em>незабываемым</em> для ваших детей</h1>
+    <p>Аниматоры, квесты, локации и полная организация — всё, чтобы вы могли просто наслаждаться моментом.</p>
+    <div class="hero-cta">
+      <a href="#search" class="btn-primary">Найти локацию</a>
+      <a href="#actions" class="btn-outline">Посмотреть пакеты</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">1200+</span>
+        <span class="stat-label">Праздников проведено</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">4.9</span>
+        <span class="stat-label">Средняя оценка</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">3 края</span>
+        <span class="stat-label">Охват регионов</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="search" class="section">
+  <div class="container">
+    <div class="section-label">🔍 Быстрый поиск</div>
+    <div class="section-title">Найдите идеальную локацию</div>
+    <p class="section-sub">Укажите регион, дату и количество гостей — мы покажем доступные площадки.</p>
+
+    <form class="search-form" action="search.html">
+      <select required>
+        <option value="" disabled selected>Выберите регион</option>
+        <option>Алтайский край</option>
+        <option>Красноярский край</option>
+        <option>Республика Тыва</option>
+      </select>
+      <input type="date" required>
+      <input type="number" max="50" placeholder="Гостей (до 50)" required>
+      <button class="btn-primary" type="submit">Найти →</button>
+    </form>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-label">🌟 Наши преимущества</div>
+    <div class="section-title">Почему выбирают нас</div>
+
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">🎭</div>
+        <h3>Профессиональные аниматоры</h3>
+        <p>Яркие персонажи и авторские программы, которые держат детей в восторге весь праздник.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🏕</div>
+        <h3>Лучшие локации</h3>
+        <p>Проверенные базы отдыха и парки — красивые, безопасные и удобные для всей семьи.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="benefit-icon">🎁</div>
+        <h3>Всё под ключ</h3>
+        <p>Берём на себя декор, сценарий, фотографа и логистику. Вам остаётся только улыбаться.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="actions" class="section">
+  <div class="container">
+    <div class="section-label">🔥 Пакеты и акции</div>
+    <div class="section-title">Выберите свой формат</div>
+
+    <div class="packages-grid">
+
+      <div class="package-card">
+        <h3>Карапуз</h3>
+        <p class="desc">Аниматор + праздничная программа на 1,5 часа. Идеально для малышей до 6 лет.</p>
+        <span class="price">от 2 700 ₽</span>
+        <a href="booking.html" class="btn-primary">Забронировать</a>
+      </div>
+
+      <div class="package-card featured">
+        <span class="badge">🔥 Хит сезона</span>
+        <h3>Игровой праздник</h3>
+        <p class="desc">Активные игры, фотосессия и незабываемые эмоции. Для детей любого возраста.</p>
+        <span class="price">от 3 200 ₽</span>
+        <a href="booking.html" class="btn-ghost">Забронировать</a>
+      </div>
+
+      <div class="package-card">
+        <h3>Фонтан счастья</h3>
+        <p class="desc">Мыльное шоу с фонтаном — зрелищный финал, который дети запомнят навсегда.</p>
+        <span class="price">от 3 900 ₽</span>
+        <a href="booking.html" class="btn-primary">Забронировать</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background: var(--white);">
+  <div class="container">
+    <div class="section-label">💬 Отзывы</div>
+    <div class="section-title">Родители говорят</div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Всё было идеально организовано! Дети были в полном восторге, аниматор просто потрясающий. Обязательно закажем снова на следующий день рождения.</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: var(--coral);">А</div>
+          <div class="reviewer-info">
+            <strong>Анна К.</strong>
+            <span>Барнаул, день рождения дочери</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Дети в восторге, очень удобно! Не нужно было ни о чём думать — всё продумано за нас. Мыльное шоу стало главным хитом праздника.</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: var(--mint);">М</div>
+          <div class="reviewer-info">
+            <strong>Михаил Р.</strong>
+            <span>Красноярск, выпускной в садике</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="review-text">Брали пакет «Игровой праздник» — 20 детей и все счастливы! Отличная команда, быстро ответили на все вопросы. Рекомендую от всей души.</p>
+        <div class="reviewer">
+          <div class="avatar" style="background: #A78BFA;">О</div>
+          <div class="reviewer-info">
+            <strong>Ольга Т.</strong>
+            <span>Абакан, день рождения сына</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section subscribe-section">
+  <div class="container">
+    <div class="section-label">📩 Будьте в курсе</div>
+    <div class="section-title">Акции и новые программы — первыми</div>
+    <p class="section-sub">Подпишитесь и получайте эксклюзивные скидки для подписчиков и анонсы новых форматов.</p>
+
+    <form class="subscribe-form">
+      <input type="email" placeholder="Ваш email" required>
+      <button class="btn-primary" type="submit">Подписаться</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Праздник в каждый дом</strong> &nbsp;|&nbsp; <a href="tel:88002223535">📞 8 (800) 222-35-35</a> &nbsp;|&nbsp; Звонок бесплатный по России</p>
+</footer>
+
+</body>
+</html>

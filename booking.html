@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бронирование — Праздник в каждый дом</title>
+<link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">🎉 Праздник <span>в каждый дом</span></a>
+  <nav>
+    <a href="index.html">Главное</a>
+    <a href="search.html">Локации</a>
+    <a href="actions.html">Акции</a>
+    <a href="booking.html" class="btn-nav">Забронировать</a>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <span class="eyebrow">📋 Шаг к празднику</span>
+    <h1>Оформление бронирования</h1>
+    <p>Заполните форму — мы свяжемся с вами в течение часа</p>
+  </div>
+</div>
+
+<div class="booking-layout">
+
+  <div class="form-col">
+
+    <div class="form-card">
+      <div class="card-title">📍 Данные о заказе</div>
+
+      <div class="field-group cols-1" style="margin-bottom:1rem">
+        <div class="field">
+          <label>Регион</label>
+          <select id="region" onchange="updateSummary()">
+            <option value="">— Выберите регион —</option>
+            <option value="Алтайский край">Алтайский край</option>
+            <option value="Красноярский край">Красноярский край</option>
+            <option value="Республика Тыва">Республика Тыва</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-group cols-1" style="margin-bottom:1rem">
+        <div class="field">
+          <label>Адрес локации</label>
+          <select id="location" onchange="updateSummary()">
+            <option value="">— Сначала выберите регион —</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field-group cols-3">
+        <div class="field">
+          <label>Дата мероприятия</label>
+          <input type="date" id="event-date" onchange="updateSummary()">
+        </div>
+        <div class="field">
+          <label>Количество человек</label>
+          <input type="number" id="guests" min="1" max="50" placeholder="До 50" onchange="updateSummary()" oninput="updateSummary()">
+        </div>
+        <div class="field">
+          <label>Базовая стоимость, ₽</label>
+          <input type="number" id="base-price" placeholder="Напр. 3200" onchange="updateSummary()" oninput="updateSummary()">
+          <span class="hint">Из выбранного пакета</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="card-title">✨ Дополнительные услуги</div>
+      <div class="services-grid">
+
+        <label class="service-option">
+          <input type="checkbox" value="2500" onchange="updateSummary()">
+          <div class="service-box">
+            <div class="service-top">
+              <div class="service-icon-name">
+                <span class="service-icon">🍽</span>
+                <span class="service-name">Питание</span>
+              </div>
+              <div class="checkmark"></div>
+            </div>
+            <div class="service-desc">Организация детского банкета и праздничного стола</div>
+            <div class="service-price">от 2 500 ₽</div>
+          </div>
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" value="3200" onchange="updateSummary()">
+          <div class="service-box">
+            <div class="service-top">
+              <div class="service-icon-name">
+                <span class="service-icon">🎭</span>
+                <span class="service-name">Аниматоры</span>
+              </div>
+              <div class="checkmark"></div>
+            </div>
+            <div class="service-desc">Профессиональные аниматоры в образе любимых персонажей</div>
+            <div class="service-price">от 3 200 ₽</div>
+          </div>
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" value="4000" onchange="updateSummary()">
+          <div class="service-box">
+            <div class="service-top">
+              <div class="service-icon-name">
+                <span class="service-icon">🎤</span>
+                <span class="service-name">Ведущий</span>
+              </div>
+              <div class="checkmark"></div>
+            </div>
+            <div class="service-desc">Опытный ведущий для сценария и ведения праздника</div>
+            <div class="service-price">от 4 000 ₽</div>
+          </div>
+        </label>
+
+        <label class="service-option">
+          <input type="checkbox" value="1500" onchange="updateSummary()">
+          <div class="service-box">
+            <div class="service-top">
+              <div class="service-icon-name">
+                <span class="service-icon">🚕</span>
+                <span class="service-name">Детское такси</span>
+              </div>
+              <div class="checkmark"></div>
+            </div>
+            <div class="service-desc">Безопасная доставка детей к месту мероприятия</div>
+            <div class="service-price">от 1 500 ₽</div>
+          </div>
+        </label>
+
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="card-title">💬 Контакты и пожелания</div>
+      <div class="field-group cols-1">
+        <div class="field">
+          <label>Email для подтверждения</label>
+          <input type="email" id="email" placeholder="example@mail.ru" onchange="updateSummary()">
+        </div>
+        <div class="field">
+          <label>Комментарий к заказу</label>
+          <textarea id="comment" placeholder="Расскажите о пожеланиях: тема праздника, аллергии, особые пожелания..."></textarea>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sidebar">
+    <div class="summary-card">
+      <div class="summary-title">🧾 Ваш заказ</div>
+
+      <div class="summary-rows" id="summary-rows">
+        <div class="summary-row">
+          <span class="label">Регион</span>
+          <span class="value" id="s-region">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Локация</span>
+          <span class="value" id="s-location">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Дата</span>
+          <span class="value" id="s-date">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Гостей</span>
+          <span class="value" id="s-guests">—</span>
+        </div>
+        <div class="summary-row">
+          <span class="label">Базовая стоимость</span>
+          <span class="value" id="s-base">—</span>
+        </div>
+      </div>
+
+      <div id="services-summary"></div>
+
+      <hr class="summary-divider">
+
+      <div class="summary-total">
+        <span class="total-label">Итого</span>
+        <span class="total-amount" id="total">0 ₽</span>
+      </div>
+
+      <button class="btn-submit" onclick="submitBooking()">Оформить бронирование →</button>
+      <div class="submit-note">Нажимая кнопку, вы соглашаетесь с условиями оказания услуг. Мы свяжемся с вами в течение часа.</div>
+    </div>
+  </div>
+
+</div>
+
+<div class="success-overlay" id="success-overlay">
+  <div class="success-modal">
+    <div class="success-emoji">🎉</div>
+    <h2>Бронирование принято!</h2>
+    <p>Мы получили вашу заявку и свяжемся с вами по email в ближайшее время. Готовьтесь к незабываемому празднику!</p>
+    <a href="index.html" class="btn-back">На главную</a>
+  </div>
+</div>
+
+<footer>
+  <p><strong>Праздник в каждый дом</strong> &nbsp;|&nbsp; <a href="tel:88002223535">📞 8 (800) 222-35-35</a> &nbsp;|&nbsp; Звонок бесплатный</p>
+</footer>
+<script src="booking.js"></script>
+</body>
+</html>
